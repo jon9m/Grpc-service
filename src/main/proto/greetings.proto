@@ -1,0 +1,17 @@
+syntax="proto3";
+
+option java_multiple_files=true;
+option java_package="com.mmk.grpc.service";
+option java_outer_classname="Greetings";
+
+message GreetingRequest{
+  string name = 1;
+}
+
+message GreetingResponse{
+  string message = 1;
+}
+
+service GreetingService{
+  rpc Greet (GreetingRequest) returns (GreetingResponse){}
+}
